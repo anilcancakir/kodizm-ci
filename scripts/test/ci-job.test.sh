@@ -561,7 +561,7 @@ unset -f ci-sandbox
 
 # 7. The failure tail of a run without a parsed report centres on the failure
 #    markers, so a failing test's name survives thousands of progress lines
-#    (watchools PR 254: the last 2000 bytes were all noise).
+#    (seen on an app: the last 2000 bytes were all noise).
 state="$work/tail-state"
 mkdir -p "$state"
 {
